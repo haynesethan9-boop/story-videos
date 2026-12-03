@@ -1,0 +1,20 @@
+{
+  "youtube_account": "149565",
+  "last_run_date": "2026-12-03",
+  "slots": {
+    "09:00": "A", "12:00": "A", "15:00": "B", "18:00": "A", "21:00": "C"
+  },
+  "lanes": {
+    "A": {"series": "Wrong Number", "slug": "wrong-number", "last_episode": 3, "planned_length": 9},
+    "B": {"series": "The Fake Date", "slug": "the-fake-date", "last_episode": 1, "planned_length": 6},
+    "C": {"series": "The Playlist", "slug": "the-playlist", "last_episode": 1, "planned_length": 6}
+  },
+  "finished_series": [],
+  "posted": [
+    {"date": "2026-12-03", "slot": "09:00", "file": "videos/wrong-number-part-1.mp4", "video_id": "ur_-xPWzSqc"},
+    {"date": "2026-12-03", "slot": "12:00", "file": "videos/wrong-number-part-2.mp4", "video_id": "kNJY2hMLjIo"},
+    {"date": "2026-12-03", "slot": "15:00", "file": "videos/the-fake-date-part-1.mp4", "video_id": "Wu10UqFP-Ms"},
+    {"date": "2026-12-03", "slot": "18:00", "file": "videos/wrong-number-part-3.mp4", "video_id": "fPdsK6NpP6w"},
+    {"date": "2026-12-03", "slot": "21:00", "file": "videos/the-playlist-part-1.mp4", "video_id": "Z6znXBopVtg"}
+  ]
+}

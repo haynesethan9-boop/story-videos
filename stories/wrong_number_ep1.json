@@ -1,0 +1,25 @@
+{
+  "series": "Wrong Number",
+  "episode": 1,
+  "contact": "Unknown Number",
+  "hook": "She texted the wrong number at 2 AM...",
+  "next": "Part 2 at 12 PM",
+  "messages": [
+    ["me", "jules are u awake"],
+    ["me", "i just got back from the library and i think i'm in love"],
+    ["them", "i'm awake but i'm not jules"],
+    ["them", "who are you in love with though"],
+    ["me", "omg wrong number"],
+    ["me", "i'm so sorry. please forget this"],
+    ["them", "absolutely not. it's 2am and i'm bored"],
+    ["them", "tell me about the library guy"],
+    ["me", "ok fine. he sits at the same table every night"],
+    ["me", "grey hoodie. always reading the same book and never turning the page"],
+    ["them", "...what book"],
+    ["me", "something blue? why"],
+    ["them", "because i've been holding a blue book for three weeks"],
+    ["them", "and i still haven't read one page"],
+    ["me", "wait"],
+    ["me", "WAIT"]
+  ]
+}
