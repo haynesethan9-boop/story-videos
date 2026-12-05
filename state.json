@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -10,25 +10,33 @@
   },
   "lanes": {
     "A": {
-      "series": "Wrong Number",
-      "slug": "wrong-number",
-      "last_episode": 6,
-      "planned_length": 9
+      "series": "Snowed In",
+      "slug": "snowed-in",
+      "last_episode": 0,
+      "planned_length": 8
     },
     "B": {
       "series": "The Fake Date",
       "slug": "the-fake-date",
-      "last_episode": 2,
+      "last_episode": 3,
       "planned_length": 6
     },
     "C": {
       "series": "The Playlist",
       "slug": "the-playlist",
-      "last_episode": 2,
+      "last_episode": 3,
       "planned_length": 6
     }
   },
-  "finished_series": [],
+  "finished_series": [
+    {
+      "series": "Wrong Number",
+      "slug": "wrong-number",
+      "last_episode": 9,
+      "planned_length": 9,
+      "finished": "2026-12-05"
+    }
+  ],
   "posted": [
     {
       "date": "2026-12-03",
@@ -89,6 +97,36 @@
       "slot": "21:00",
       "file": "videos/the-playlist-part-2.mp4",
       "video_id": "-iUQ4ccxu5o"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "09:00",
+      "file": "videos/wrong-number-part-7.mp4",
+      "video_id": "-Jm_qKPHN4Y"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "12:00",
+      "file": "videos/wrong-number-part-8.mp4",
+      "video_id": "ejTaVPWMWlc"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "15:00",
+      "file": "videos/the-fake-date-part-3.mp4",
+      "video_id": "_UnS-NWQreI"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "18:00",
+      "file": "videos/wrong-number-part-9.mp4",
+      "video_id": "DBPYGMEWIk8"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "21:00",
+      "file": "videos/the-playlist-part-3.mp4",
+      "video_id": "65W_UXiwa1Q"
     }
   ]
 }
