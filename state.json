@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-05",
+  "last_run_date": "2026-12-06",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,19 +12,19 @@
     "A": {
       "series": "Snowed In",
       "slug": "snowed-in",
-      "last_episode": 0,
+      "last_episode": 3,
       "planned_length": 8
     },
     "B": {
       "series": "The Fake Date",
       "slug": "the-fake-date",
-      "last_episode": 3,
+      "last_episode": 4,
       "planned_length": 6
     },
     "C": {
       "series": "The Playlist",
       "slug": "the-playlist",
-      "last_episode": 3,
+      "last_episode": 4,
       "planned_length": 6
     }
   },
@@ -127,6 +127,36 @@
       "slot": "21:00",
       "file": "videos/the-playlist-part-3.mp4",
       "video_id": "65W_UXiwa1Q"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "09:00",
+      "file": "videos/snowed-in-part-1.mp4",
+      "video_id": "XIXaaqV1PUQ"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "12:00",
+      "file": "videos/snowed-in-part-2.mp4",
+      "video_id": "YstL9RYiVbs"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "15:00",
+      "file": "videos/the-fake-date-part-4.mp4",
+      "video_id": "F-Ly31fh42Q"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "18:00",
+      "file": "videos/snowed-in-part-3.mp4",
+      "video_id": "YX4175ZxRkQ"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "21:00",
+      "file": "videos/the-playlist-part-4.mp4",
+      "video_id": "oHN4vx1x9Rw"
     }
   ]
 }
