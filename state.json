@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-06",
+  "last_run_date": "2026-12-07",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "Snowed In",
       "slug": "snowed-in",
-      "last_episode": 3,
+      "last_episode": 4,
       "planned_length": 8
     },
     "B": {
@@ -157,6 +157,35 @@
       "slot": "21:00",
       "file": "videos/the-playlist-part-4.mp4",
       "video_id": "oHN4vx1x9Rw"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "09:00",
+      "file": "videos/snowed-in-part-4.mp4",
+      "video_id": "y_yHLvdzt9A"
     }
-  ]
+  ],
+  "pending_uploads": [
+    {
+      "file": "videos/snowed-in-part-5.mp4",
+      "story": "stories/snowed_in_ep5.json",
+      "intended": "2026-12-07 12:00"
+    },
+    {
+      "file": "videos/the-fake-date-part-5.mp4",
+      "story": "stories/fake_date_ep5.json",
+      "intended": "2026-12-07 15:00"
+    },
+    {
+      "file": "videos/snowed-in-part-6.mp4",
+      "story": "stories/snowed_in_ep6.json",
+      "intended": "2026-12-07 18:00"
+    },
+    {
+      "file": "videos/the-playlist-part-5.mp4",
+      "story": "stories/playlist_ep5.json",
+      "intended": "2026-12-07 21:00"
+    }
+  ],
+  "pending_note": "Rendered and pushed but NOT uploaded: Windsor.ai team limit is 1 YouTube upload/day. last_episode only counts posted parts."
 }
