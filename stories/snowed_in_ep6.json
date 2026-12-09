@@ -1,21 +1,81 @@
-{"series":"Snowed In","episode":6,"contact":"Cal (Room 312)","hook":"He saved his biggest secret for last","next":"Part 7 at 6 PM",
-"messages":[
-["me","survived the mom call. and the POWER'S BACK"],
-["them","the heater is clanking like a dying robot"],
-["me","beautiful dying robot"],
-["them","what did your mom say"],
-["me","first she yelled. then she asked who 'the noodle guy' is"],
-["them","you told your mom about me?"],
-["me","i said you rescued me with a phone light"],
-["them","generous. i walked down one staircase"],
-["me","can i be honest. i didn't give that seat away just for the freshman"],
-["them","...why else"],
-["me","i didn't want you alone in this building for the holidays"],
-["them","lena"],
-["them","i'm the one who asked the RA to save that seat for you"],
-["me","YOU got me the seat??"],
-["them","i wanted you home. even if it meant being snowed in alone"],
-["me","that's the nicest thing anyone's ever done for me"],
-["them","there's something else. i should have told you on day one"],
-["them","i'm transferring after this semester. i won't be here in january"]
-]}
+{
+  "series": "Snowed In",
+  "episode": 6,
+  "contact": "Cal (Room 312)",
+  "hook": "He saved his biggest secret for last",
+  "next": "Part 7 at 12 PM",
+  "messages": [
+    [
+      "me",
+      "survived the mom call. and the POWER'S BACK"
+    ],
+    [
+      "them",
+      "the heater is clanking like a dying robot"
+    ],
+    [
+      "me",
+      "beautiful dying robot"
+    ],
+    [
+      "them",
+      "what did your mom say"
+    ],
+    [
+      "me",
+      "first she yelled. then she asked who 'the noodle guy' is"
+    ],
+    [
+      "them",
+      "you told your mom about me?"
+    ],
+    [
+      "me",
+      "i said you rescued me with a phone light"
+    ],
+    [
+      "them",
+      "generous. i walked down one staircase"
+    ],
+    [
+      "me",
+      "can i be honest. i didn't give that seat away just for the freshman"
+    ],
+    [
+      "them",
+      "...why else"
+    ],
+    [
+      "me",
+      "i didn't want you alone in this building for the holidays"
+    ],
+    [
+      "them",
+      "lena"
+    ],
+    [
+      "them",
+      "i'm the one who asked the RA to save that seat for you"
+    ],
+    [
+      "me",
+      "YOU got me the seat??"
+    ],
+    [
+      "them",
+      "i wanted you home. even if it meant being snowed in alone"
+    ],
+    [
+      "me",
+      "that's the nicest thing anyone's ever done for me"
+    ],
+    [
+      "them",
+      "there's something else. i should have told you on day one"
+    ],
+    [
+      "them",
+      "i'm transferring after this semester. i won't be here in january"
+    ]
+  ]
+}

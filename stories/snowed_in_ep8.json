@@ -1,0 +1,27 @@
+{
+  "series": "Snowed In",
+  "episode": 8,
+  "contact": "Cal (Room 312)",
+  "hook": "She had 40 minutes to answer him",
+  "next": "New story tomorrow",
+  "messages": [
+    ["me", "i can't answer that for you"],
+    ["them", "i know. that's why i asked"],
+    ["me", "ok. honestly? i want you to stay"],
+    ["me", "but not for me. only if you want to be here"],
+    ["them", "i told my parents i'd be closer to them"],
+    ["me", "then call them. right now. before midnight"],
+    ["them", "it's 6 am where they are"],
+    ["me", "cal. 32 minutes"],
+    ["them", "ok calling. don't go back inside"],
+    ["me", "i'm a human popsicle but i'm here"],
+    ["them", "my mom laughed. she said she's flying HERE in march"],
+    ["them", "she wants to meet the girl who gave away her seat"],
+    ["me", "wait. so you're..."],
+    ["them", "transfer cancelled. 11:41 pm. staying"],
+    ["me", "CAL"],
+    ["them", "one condition. we finish that monopoly game"],
+    ["me", "deal. but i keep the railroad"],
+    ["them", "you can keep me too. if you want"]
+  ]
+}
