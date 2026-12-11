@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-10",
+  "last_run_date": "2026-12-11",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -10,10 +10,10 @@
   },
   "lanes": {
     "A": {
-      "series": "Snowed In",
-      "slug": "snowed-in",
-      "last_episode": 7,
-      "planned_length": 8
+      "series": null,
+      "slug": null,
+      "last_episode": 0,
+      "planned_length": null
     },
     "B": {
       "series": "The Fake Date",
@@ -35,6 +35,13 @@
       "last_episode": 9,
       "planned_length": 9,
       "finished": "2026-12-05"
+    },
+    {
+      "series": "Snowed In",
+      "slug": "snowed-in",
+      "last_episode": 8,
+      "planned_length": 8,
+      "finished": "2026-12-11"
     }
   ],
   "posted": [
@@ -181,6 +188,12 @@
       "slot": "09:00",
       "file": "videos/snowed-in-part-7.mp4",
       "video_id": "DDI9bDhPAms"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "09:00",
+      "file": "videos/snowed-in-part-8.mp4",
+      "video_id": "DHyOLCdqrvo"
     }
   ],
   "pending_uploads": [
@@ -190,15 +203,10 @@
       "intended": "2026-12-10 15:00"
     },
     {
-      "file": "videos/snowed-in-part-8.mp4",
-      "story": "stories/snowed_in_ep8.json",
-      "intended": "2026-12-10 18:00"
-    },
-    {
       "file": "videos/the-playlist-part-5.mp4",
       "story": "stories/playlist_ep5.json",
       "intended": "2026-12-10 21:00"
     }
   ],
-  "pending_note": "Rendered and pushed but NOT uploaded: Windsor.ai team limit is 1 YouTube upload/day (hit again 2026-12-10, fourth day running). No new episodes written while the backlog exists. last_episode only counts posted parts. The 'next' lines in pending episodes assume their intended slot and need re-rendering if posted at a different slot. Snowed In 8 is the series finale (next = 'New story tomorrow'); move Snowed In to finished_series once it posts."
+  "pending_note": "Rendered and pushed but NOT uploaded: Windsor.ai team limit is 1 YouTube upload/day (hit again 2026-12-11, fifth day running). No new episodes written while the backlog exists. last_episode only counts posted parts. The 'next' lines in pending episodes assume their intended slot and need re-rendering if posted at a different slot. Snowed In finished 2026-12-11 (finale posted 9 AM). Lane A has no series yet: start a brand-new original series there (planned_length 6-9) when uploads can resume."
 }
