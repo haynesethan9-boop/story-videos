@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-12",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -18,7 +18,7 @@
     "B": {
       "series": "The Fake Date",
       "slug": "the-fake-date",
-      "last_episode": 4,
+      "last_episode": 5,
       "planned_length": 6
     },
     "C": {
@@ -194,19 +194,20 @@
       "slot": "09:00",
       "file": "videos/snowed-in-part-8.mp4",
       "video_id": "DHyOLCdqrvo"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "15:00",
+      "file": "videos/the-fake-date-part-5.mp4",
+      "video_id": "r3dQB94gCZk"
     }
   ],
   "pending_uploads": [
-    {
-      "file": "videos/the-fake-date-part-5.mp4",
-      "story": "stories/fake_date_ep5.json",
-      "intended": "2026-12-10 15:00"
-    },
     {
       "file": "videos/the-playlist-part-5.mp4",
       "story": "stories/playlist_ep5.json",
       "intended": "2026-12-10 21:00"
     }
   ],
-  "pending_note": "Rendered and pushed but NOT uploaded: Windsor.ai team limit is 1 YouTube upload/day (hit again 2026-12-11, fifth day running). No new episodes written while the backlog exists. last_episode only counts posted parts. The 'next' lines in pending episodes assume their intended slot and need re-rendering if posted at a different slot. Snowed In finished 2026-12-11 (finale posted 9 AM). Lane A has no series yet: start a brand-new original series there (planned_length 6-9) when uploads can resume."
+  "pending_note": "Rendered and pushed but NOT uploaded: Windsor.ai team limit is 1 YouTube upload/day (hit again 2026-12-12, sixth day running). 2026-12-12: used the single upload on the backlog (The Fake Date 5 at 3 PM). Next priority: The Playlist 5 (its 'next' line says 'Part 6 tomorrow at 9 PM', so post it in a 9 PM slot or re-render). No new episodes written while the backlog exists. last_episode only counts posted parts. Lane A has no series yet: start a brand-new original series there (planned_length 6-9) when uploads can resume."
 }
