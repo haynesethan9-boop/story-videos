@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-13",
+  "last_run_date": "2026-12-14",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -22,10 +22,10 @@
       "planned_length": 6
     },
     "C": {
-      "series": "The Playlist",
-      "slug": "the-playlist",
-      "last_episode": 5,
-      "planned_length": 6
+      "series": null,
+      "slug": null,
+      "last_episode": 0,
+      "planned_length": null
     }
   },
   "finished_series": [
@@ -42,6 +42,13 @@
       "last_episode": 8,
       "planned_length": 8,
       "finished": "2026-12-11"
+    },
+    {
+      "series": "The Playlist",
+      "slug": "the-playlist",
+      "last_episode": 6,
+      "planned_length": 6,
+      "finished": "2026-12-14"
     }
   ],
   "posted": [
@@ -206,8 +213,23 @@
       "slot": "21:00",
       "file": "videos/the-playlist-part-5.mp4",
       "video_id": "fdA-OWxLZFs"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "21:00",
+      "file": "videos/the-playlist-part-6.mp4",
+      "video_id": "vzbzX2u6IYw"
     }
   ],
-  "pending_uploads": [],
-  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (seventh day running, checked 2026-12-13). 2026-12-13: used the single upload on the backlog (The Playlist 5, scheduled 9 PM). Backlog is now empty. Until the plan is upgraded, write and post one episode a day only. Next priority: The Playlist 6 (finale) in the 9 PM slot on 2026-12-14, since Part 5's 'next' line says 'Part 6 tomorrow at 9 PM'. Then The Fake Date 6 (finale). Lane A has no series yet: start a brand-new original series there (planned_length 6-9) when uploads can resume. last_episode only counts posted parts."
+  "pending_uploads": [
+    {
+      "file": "videos/the-fake-date-part-6.mp4",
+      "story": "stories/fake_date_ep6.json",
+      "lane": "B",
+      "slot": "15:00",
+      "title": "The fake date at the wedding was never fake 💍 #shorts",
+      "note": "rendered and pushed 2026-12-14; upload refused by Windsor 1/day limit"
+    }
+  ],
+  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (eighth day running, checked 2026-12-14; a 2nd upload was refused). 2026-12-14: used the single upload on The Playlist 6 (finale, scheduled 9 PM). The Playlist is finished; lane C needs a brand-new original series. Next priority: upload the already-rendered The Fake Date 6 (finale, in pending_uploads) in the 3 PM slot on 2026-12-15, then mark The Fake Date finished. Lanes A and C have no series: start brand-new original series there (planned_length 6-9) when uploads can resume. last_episode only counts posted parts."
 }
