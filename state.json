@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-14",
+  "last_run_date": "2026-12-15",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -16,10 +16,10 @@
       "planned_length": 8
     },
     "B": {
-      "series": "The Fake Date",
-      "slug": "the-fake-date",
-      "last_episode": 5,
-      "planned_length": 6
+      "series": null,
+      "slug": null,
+      "last_episode": 0,
+      "planned_length": null
     },
     "C": {
       "series": "Secret Santa",
@@ -49,6 +49,13 @@
       "last_episode": 6,
       "planned_length": 6,
       "finished": "2026-12-14"
+    },
+    {
+      "series": "The Fake Date",
+      "slug": "the-fake-date",
+      "last_episode": 6,
+      "planned_length": 6,
+      "finished": "2026-12-15"
     }
   ],
   "posted": [
@@ -219,17 +226,47 @@
       "slot": "21:00",
       "file": "videos/the-playlist-part-6.mp4",
       "video_id": "vzbzX2u6IYw"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "15:00",
+      "file": "videos/the-fake-date-part-6.mp4",
+      "video_id": "0DEospxCZWE"
     }
   ],
   "pending_uploads": [
     {
-      "file": "videos/the-fake-date-part-6.mp4",
-      "story": "stories/fake_date_ep6.json",
-      "lane": "B",
-      "slot": "15:00",
-      "title": "The fake date at the wedding was never fake 💍 #shorts",
-      "note": "rendered and pushed 2026-12-14; upload refused by Windsor 1/day limit"
+      "file": "videos/the-tutor-part-1.mp4",
+      "story": "stories/tutor_ep1.json",
+      "lane": "A",
+      "slot": "09:00",
+      "title": "She hired a tutor… it was the guy she spilled coffee on ☕ #shorts",
+      "note": "rendered and pushed 2026-12-15; upload refused by Windsor 1/day limit"
+    },
+    {
+      "file": "videos/the-tutor-part-2.mp4",
+      "story": "stories/tutor_ep2.json",
+      "lane": "A",
+      "slot": "12:00",
+      "title": "He kept the $5 she left on his ruined notes 💵 #shorts",
+      "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
+    },
+    {
+      "file": "videos/the-tutor-part-3.mp4",
+      "story": "stories/tutor_ep3.json",
+      "lane": "A",
+      "slot": "18:00",
+      "title": "Her tutor had a secret — and the professor found out 😳 #shorts",
+      "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
+    },
+    {
+      "file": "videos/secret-santa-part-1.mp4",
+      "story": "stories/secret_santa_ep1.json",
+      "lane": "C",
+      "slot": "21:00",
+      "title": "Her Secret Santa knows more about her than anyone 🎁 #shorts",
+      "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
     }
   ],
-  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (eighth day running, checked 2026-12-14; a 2nd upload was refused). 2026-12-14: used the single upload on The Playlist 6 (finale, scheduled 9 PM). The Playlist is finished; lane C needs a brand-new original series. Next priority: upload the already-rendered The Fake Date 6 (finale, in pending_uploads) in the 3 PM slot on 2026-12-15, then mark The Fake Date finished. Lanes A and C have no series: start brand-new original series there (planned_length 6-9) when uploads can resume. last_episode only counts posted parts."
+  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (ninth day running, checked 2026-12-15; a 2nd upload was refused). 2026-12-15: used the single upload on The Fake Date 6 (finale, scheduled 3 PM); The Fake Date is finished and lane B needs a brand-new original series. New series started and rendered but not posted: lane A The Tutor (parts 1-3) and lane C Secret Santa (part 1), all in pending_uploads. Their 'next' lines assume same-day posting, so re-check/re-render the 'next' text before uploading on a later day. Do not render more new episodes until the backlog clears; next priority is The Tutor 1 in the 9 AM slot. last_episode only counts posted parts."
 }
