@@ -1,0 +1,19 @@
+{"series":"The Tutor","episode":1,"contact":"Jonah (Stats Tutor)","hook":"She hired a tutor. It was the guy she soaked","next":"Part 2 at 12 PM",
+"messages":[
+["me","hi! saw your flyer in the library. you tutor stats?"],
+["them","i do. 20 an hour, first session free"],
+["me","perfect. i have a midterm friday and i'm drowning"],
+["them","we can fix drowning. where do you want to meet"],
+["me","the café on the ground floor? 4pm?"],
+["them","sure. fair warning, i avoid that café now"],
+["me","why"],
+["them","someone spilled an entire iced latte on me there last week"],
+["me","oh no"],
+["them","all over my notes. and my white shirt"],
+["me","...was it a girl in a yellow raincoat"],
+["them","how do you know that"],
+["me","no reason. let's meet at the quad instead"],
+["them","wait"],
+["them","was it you??"],
+["me","see you at 4. wear a dark shirt"]
+]}

@@ -10,10 +10,10 @@
   },
   "lanes": {
     "A": {
-      "series": null,
-      "slug": null,
+      "series": "The Tutor",
+      "slug": "the-tutor",
       "last_episode": 0,
-      "planned_length": null
+      "planned_length": 8
     },
     "B": {
       "series": "The Fake Date",
@@ -22,10 +22,10 @@
       "planned_length": 6
     },
     "C": {
-      "series": null,
-      "slug": null,
+      "series": "Secret Santa",
+      "slug": "secret-santa",
       "last_episode": 0,
-      "planned_length": null
+      "planned_length": 7
     }
   },
   "finished_series": [
