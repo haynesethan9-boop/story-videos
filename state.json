@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-15",
+  "last_run_date": "2026-12-16",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "The Tutor",
       "slug": "the-tutor",
-      "last_episode": 0,
+      "last_episode": 1,
       "planned_length": 8
     },
     "B": {
@@ -232,24 +232,22 @@
       "slot": "15:00",
       "file": "videos/the-fake-date-part-6.mp4",
       "video_id": "0DEospxCZWE"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "09:00",
+      "file": "videos/the-tutor-part-1.mp4",
+      "video_id": "woyAcqCvkJY"
     }
   ],
   "pending_uploads": [
-    {
-      "file": "videos/the-tutor-part-1.mp4",
-      "story": "stories/tutor_ep1.json",
-      "lane": "A",
-      "slot": "09:00",
-      "title": "She hired a tutor… it was the guy she spilled coffee on ☕ #shorts",
-      "note": "rendered and pushed 2026-12-15; upload refused by Windsor 1/day limit"
-    },
     {
       "file": "videos/the-tutor-part-2.mp4",
       "story": "stories/tutor_ep2.json",
       "lane": "A",
       "slot": "12:00",
       "title": "He kept the $5 she left on his ruined notes 💵 #shorts",
-      "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
+      "note": "rendered and pushed 2026-12-15; upload refused 2026-12-16 by Windsor 1/day limit"
     },
     {
       "file": "videos/the-tutor-part-3.mp4",
@@ -268,5 +266,5 @@
       "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
     }
   ],
-  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (ninth day running, checked 2026-12-15; a 2nd upload was refused). 2026-12-15: used the single upload on The Fake Date 6 (finale, scheduled 3 PM); The Fake Date is finished and lane B needs a brand-new original series. New series started and rendered but not posted: lane A The Tutor (parts 1-3) and lane C Secret Santa (part 1), all in pending_uploads. Their 'next' lines assume same-day posting, so re-check/re-render the 'next' text before uploading on a later day. Do not render more new episodes until the backlog clears; next priority is The Tutor 1 in the 9 AM slot. last_episode only counts posted parts."
+  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (tenth day running, checked 2026-12-16; 2nd upload (The Tutor 2) refused). 2026-12-16: used the single upload on The Tutor 1 (scheduled 9 AM, video woyAcqCvkJY). Still pending: The Tutor 2-3 and Secret Santa 1 (rendered, in pending_uploads). Lane B still has no series; start a brand-new original series there once the backlog clears. Their 'next' lines assume same-day posting (Tutor 2 says 'Part 3 at 6 PM', Tutor 3 'Part 4 tomorrow at 9 AM', Secret Santa 1 'Part 2 tomorrow at 9 PM'), so re-check/re-render the 'next' text before uploading on a later day. Do not render more new episodes until the backlog clears; next priority is The Tutor 2 in the 9 AM slot. last_episode only counts posted parts."
 }
