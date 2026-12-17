@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-16",
+  "last_run_date": "2026-12-17",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "The Tutor",
       "slug": "the-tutor",
-      "last_episode": 1,
+      "last_episode": 2,
       "planned_length": 8
     },
     "B": {
@@ -238,24 +238,22 @@
       "slot": "09:00",
       "file": "videos/the-tutor-part-1.mp4",
       "video_id": "woyAcqCvkJY"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "09:00",
+      "file": "videos/the-tutor-part-2.mp4",
+      "video_id": "WJWKECNPleU"
     }
   ],
   "pending_uploads": [
-    {
-      "file": "videos/the-tutor-part-2.mp4",
-      "story": "stories/tutor_ep2.json",
-      "lane": "A",
-      "slot": "12:00",
-      "title": "He kept the $5 she left on his ruined notes 💵 #shorts",
-      "note": "rendered and pushed 2026-12-15; upload refused 2026-12-16 by Windsor 1/day limit"
-    },
     {
       "file": "videos/the-tutor-part-3.mp4",
       "story": "stories/tutor_ep3.json",
       "lane": "A",
       "slot": "18:00",
       "title": "Her tutor had a secret — and the professor found out 😳 #shorts",
-      "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
+      "note": "rendered 2026-12-15; not attempted 2026-12-17 (limit). Tutor 2 (posted) says 'Part 3 tomorrow at 9 AM', so post this 2026-12-18 at 9 AM."
     },
     {
       "file": "videos/secret-santa-part-1.mp4",
@@ -263,8 +261,8 @@
       "lane": "C",
       "slot": "21:00",
       "title": "Her Secret Santa knows more about her than anyone 🎁 #shorts",
-      "note": "rendered and pushed 2026-12-15; not attempted (limit reached)"
+      "note": "re-rendered 2026-12-17 ('7 days to figure out', counting to Dec 24); upload refused 2026-12-17 by Windsor 1/day limit. If posted later, change the day count and re-render."
     }
   ],
-  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (tenth day running, checked 2026-12-16; 2nd upload (The Tutor 2) refused). 2026-12-16: used the single upload on The Tutor 1 (scheduled 9 AM, video woyAcqCvkJY). Still pending: The Tutor 2-3 and Secret Santa 1 (rendered, in pending_uploads). Lane B still has no series; start a brand-new original series there once the backlog clears. Their 'next' lines assume same-day posting (Tutor 2 says 'Part 3 at 6 PM', Tutor 3 'Part 4 tomorrow at 9 AM', Secret Santa 1 'Part 2 tomorrow at 9 PM'), so re-check/re-render the 'next' text before uploading on a later day. Do not render more new episodes until the backlog clears; next priority is The Tutor 2 in the 9 AM slot. last_episode only counts posted parts."
+  "pending_note": "Windsor.ai team limit is still 1 YouTube upload/day (eleventh day running, checked 2026-12-17; 2nd upload (Secret Santa 1) refused). 2026-12-17: used the single upload on The Tutor 2 (re-rendered with 'Part 3 tomorrow at 9 AM', scheduled 9 AM, video WJWKECNPleU). Still pending: The Tutor 3 (next priority, 2026-12-18 9 AM; its 'next' says 'Part 4 tomorrow at 9 AM') and Secret Santa 1 (its '7 days' line assumes 2026-12-17 posting; re-check). Lane B still has no series; start a brand-new original series there once the backlog clears. Do not render more new episodes until the backlog clears. last_episode only counts posted parts."
 }
