@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-19",
+  "last_run_date": "2026-12-20",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "The Tutor",
       "slug": "the-tutor",
-      "last_episode": 4,
+      "last_episode": 5,
       "planned_length": 8
     },
     "B": {
@@ -256,6 +256,12 @@
       "slot": "09:00",
       "file": "videos/the-tutor-part-4.mp4",
       "video_id": "XoTpmwI00uk"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "09:00",
+      "file": "videos/the-tutor-part-5.mp4",
+      "video_id": "Am2FTJ7sPSU"
     }
   ],
   "pending_uploads": [
@@ -265,8 +271,8 @@
       "lane": "C",
       "slot": "21:00",
       "title": "Her Secret Santa knows more about her than anyone 🎁 #shorts",
-      "note": "re-rendered 2026-12-18 ('6 days to figure out', counting to Dec 24); upload not attempted 2026-12-19 (Windsor still Trial, 1/day, used on The Tutor 4). If posted later, change the day count (Dec 20 = 4 days, Dec 21 = 3 ...) and re-render. After Dec 24 the countdown premise breaks; rework or retire the series."
+      "note": "re-rendered 2026-12-18 ('6 days to figure out', counting to Dec 24); not uploaded 2026-12-19 or 2026-12-20 (Windsor Trial, 1/day, used on The Tutor 4 and 5). If posted later, change the day count (Dec 21 = 3, Dec 22 = 2 ...) and re-render. After Dec 24 the countdown premise breaks; rework or retire the series."
     }
   ],
-  "pending_note": "Windsor.ai team is still on the Trial plan, limit 1 YouTube upload/day (thirteenth day running, checked 2026-12-19 via get_current_user + action history). 2026-12-19: used the single upload on The Tutor 4 (scheduled 9 AM, video XoTpmwI00uk); its 'next' says 'Part 5 tomorrow at 9 AM', so the next run should write/render The Tutor 5 for 2026-12-20 9 AM. Still pending: Secret Santa 1 (day count must be fixed before posting; Christmas premise expires Dec 24). Lane B still has no series. Do not render more new episodes beyond the one promised part until the backlog clears. last_episode only counts posted parts."
+  "pending_note": "Windsor.ai team is still on the Trial plan, limit 1 YouTube upload/day (fourteenth day running, checked 2026-12-20 via get_current_user + action history). 2026-12-20: used the single upload on The Tutor 5 (scheduled 9 AM, video Am2FTJ7sPSU); its 'next' says 'Part 6 tomorrow at 9 AM', so the next run should write/render The Tutor 6 for 2026-12-21 9 AM. Still pending: Secret Santa 1 (day count must be fixed before posting; Christmas premise expires Dec 24). Lane B still has no series. Do not render more new episodes beyond the one promised part until the backlog clears. last_episode only counts posted parts."
 }
