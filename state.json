@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -10,10 +10,10 @@
   },
   "lanes": {
     "A": {
-      "series": "The Tutor",
-      "slug": "the-tutor",
-      "last_episode": 7,
-      "planned_length": 8
+      "series": null,
+      "slug": null,
+      "last_episode": 0,
+      "planned_length": null
     },
     "B": {
       "series": null,
@@ -56,6 +56,13 @@
       "last_episode": 6,
       "planned_length": 6,
       "finished": "2026-12-15"
+    },
+    {
+      "series": "The Tutor",
+      "slug": "the-tutor",
+      "last_episode": 8,
+      "planned_length": 8,
+      "finished": "2026-12-23"
     }
   ],
   "posted": [
@@ -274,6 +281,12 @@
       "slot": "09:00",
       "file": "videos/the-tutor-part-7.mp4",
       "video_id": "CPhMSaIjwHg"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "09:00",
+      "file": "videos/the-tutor-part-8.mp4",
+      "video_id": "VEexMohbgEk"
     }
   ],
   "pending_uploads": [
@@ -286,5 +299,5 @@
       "note": "re-rendered 2026-12-18 ('6 days to figure out', counting to Dec 24); not uploaded 2026-12-19 through 2026-12-22 (Windsor Trial, 1/day, used on The Tutor 4-7). If posted on Dec 23 the count would be 1; after Dec 24 the countdown premise breaks, so rework or retire the series (likely retire and start a new lane-C series after the holidays)."
     }
   ],
-  "pending_note": "Windsor.ai team is still on the Trial plan, limit 1 YouTube upload/day (confirmed again 2026-12-22 via get_current_user + action history). 2026-12-22: used the single upload on The Tutor 7 (scheduled 9 AM, video CPhMSaIjwHg); its 'next' says 'Part 8 tomorrow at 9 AM', so the next run should write/render The Tutor 8 (series finale, planned_length 8) for 2026-12-23 9 AM with next 'New story tomorrow', then move The Tutor to finished_series and start a new lane-A series on 2026-12-24. Ep7 cliffhanger: she told him to go to Edinburgh and she'll wait; he says he already answered the program this morning (answer not revealed). Dinner is tonight at 7pm in-story. Still pending: Secret Santa 1 (Christmas premise expires Dec 24). Lane B still has no series. Do not render more new episodes beyond the one promised part until the backlog clears. last_episode only counts posted parts."
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-23 via get_current_user). 2026-12-23: used the single upload on The Tutor 8 (series finale, scheduled 9 AM, video VEexMohbgEk, next 'New story tomorrow'). The Tutor moved to finished_series. Lane A is empty: next run should start a brand-new original lane-A series (Part 1 for 2026-12-24 9 AM, planned_length 6-9). Secret Santa 1 still pending; its Dec 24 countdown premise expires tomorrow, so retire it or rework it rather than post it late. Lane B still has no series. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts."
 }
