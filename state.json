@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-23",
+  "last_run_date": "2026-12-24",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -10,10 +10,10 @@
   },
   "lanes": {
     "A": {
-      "series": null,
-      "slug": null,
-      "last_episode": 0,
-      "planned_length": null
+      "series": "Lost and Found",
+      "slug": "lost-and-found",
+      "last_episode": 1,
+      "planned_length": 7
     },
     "B": {
       "series": null,
@@ -22,10 +22,10 @@
       "planned_length": null
     },
     "C": {
-      "series": "Secret Santa",
-      "slug": "secret-santa",
+      "series": null,
+      "slug": null,
       "last_episode": 0,
-      "planned_length": 7
+      "planned_length": null
     }
   },
   "finished_series": [
@@ -287,17 +287,24 @@
       "slot": "09:00",
       "file": "videos/the-tutor-part-8.mp4",
       "video_id": "VEexMohbgEk"
-    }
-  ],
-  "pending_uploads": [
+    },
     {
-      "file": "videos/secret-santa-part-1.mp4",
-      "story": "stories/secret_santa_ep1.json",
-      "lane": "C",
-      "slot": "21:00",
-      "title": "Her Secret Santa knows more about her than anyone 🎁 #shorts",
-      "note": "re-rendered 2026-12-18 ('6 days to figure out', counting to Dec 24); not uploaded 2026-12-19 through 2026-12-22 (Windsor Trial, 1/day, used on The Tutor 4-7). If posted on Dec 23 the count would be 1; after Dec 24 the countdown premise breaks, so rework or retire the series (likely retire and start a new lane-C series after the holidays)."
+      "date": "2026-12-24",
+      "slot": "09:00",
+      "file": "videos/lost-and-found-part-1.mp4",
+      "video_id": "txSmC8v_cT4"
     }
   ],
-  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-23 via get_current_user). 2026-12-23: used the single upload on The Tutor 8 (series finale, scheduled 9 AM, video VEexMohbgEk, next 'New story tomorrow'). The Tutor moved to finished_series. Lane A is empty: next run should start a brand-new original lane-A series (Part 1 for 2026-12-24 9 AM, planned_length 6-9). Secret Santa 1 still pending; its Dec 24 countdown premise expires tomorrow, so retire it or rework it rather than post it late. Lane B still has no series. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts."
+  "pending_uploads": [],
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-24 via get_current_user). 2026-12-24: used the single upload on Lost and Found 1 (new lane-A series, planned 7 parts, scheduled 9 AM, video txSmC8v_cT4, next 'Part 2 tomorrow at 9 AM'). Plot so far: she (21) lost her grandma-knitted red scarf on the 6:40 train; a stranger (heading home for Christmas, 3 stops past hers) found it via the number stitched on the tag; an open envelope in the pocket reads 'to whoever finds this' and she didn't write it. Secret Santa retired (premise expired), lane C now empty; lane B still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
+  "retired_series": [
+    {
+      "series": "Secret Santa",
+      "slug": "secret-santa",
+      "last_episode": 0,
+      "planned_length": 7,
+      "retired": "2026-12-24",
+      "reason": "Part 1 never uploaded (Windsor 1/day limit); its countdown-to-Dec-24 premise expired. Story file kept in stories/ for reuse next year."
+    }
+  ]
 }
