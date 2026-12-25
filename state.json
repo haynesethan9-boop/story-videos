@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "Lost and Found",
       "slug": "lost-and-found",
-      "last_episode": 1,
+      "last_episode": 2,
       "planned_length": 7
     },
     "B": {
@@ -293,10 +293,16 @@
       "slot": "09:00",
       "file": "videos/lost-and-found-part-1.mp4",
       "video_id": "txSmC8v_cT4"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "09:00",
+      "file": "videos/lost-and-found-part-2.mp4",
+      "video_id": "ySONlon18CE"
     }
   ],
   "pending_uploads": [],
-  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-24 via get_current_user). 2026-12-24: used the single upload on Lost and Found 1 (new lane-A series, planned 7 parts, scheduled 9 AM, video txSmC8v_cT4, next 'Part 2 tomorrow at 9 AM'). Plot so far: she (21) lost her grandma-knitted red scarf on the 6:40 train; a stranger (heading home for Christmas, 3 stops past hers) found it via the number stitched on the tag; an open envelope in the pocket reads 'to whoever finds this' and she didn't write it. Secret Santa retired (premise expired), lane C now empty; lane B still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-25 via get_current_user). 2026-12-25: used the single upload on Lost and Found 2 (scheduled 9 AM, video ySONlon18CE, next 'Part 3 tomorrow at 9 AM'). Plot so far: she (21) lost her grandma-knitted red scarf on the 6:40 train; a stranger (heading home for Christmas, 3 stops past hers) found it via the number stitched on the tag. Part 2 (Christmas morning): the open envelope 'to whoever finds this' is in her grandma's loopy cursive with grandma's signature sheep drawing; second line: 'if you found her scarf, you've found my granddaughter too.' Cliffhanger: there's a list under it, and HIS name is on it (so grandma somehow knows him). Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
   "retired_series": [
     {
       "series": "Secret Santa",
