@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-26",
+  "last_run_date": "2026-12-27",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "Lost and Found",
       "slug": "lost-and-found",
-      "last_episode": 3,
+      "last_episode": 4,
       "planned_length": 7
     },
     "B": {
@@ -305,10 +305,16 @@
       "slot": "09:00",
       "file": "videos/lost-and-found-part-3.mp4",
       "video_id": "DeXWqUhBlmo"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "09:00",
+      "file": "videos/lost-and-found-part-4.mp4",
+      "video_id": "1U1mNOKWDUc"
     }
   ],
   "pending_uploads": [],
-  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-26 via get_current_user). 2026-12-26: used the single upload on Lost and Found 3 (scheduled 9 AM, video DeXWqUhBlmo, next 'Part 4 tomorrow at 9 AM'). Plot so far: she (21) lost her grandma-knitted red scarf on the 6:40 train; Theo (blue hat, always reading, heading home for Christmas, 3 stops past hers) found it via the number stitched on the tag. Part 2: open envelope 'to whoever finds this' in grandma's loopy cursive with her sheep drawing: 'if you found her scarf, you've found my granddaughter too.' Part 3: list titled 'people i'd trust to find it': mr. okafor the conductor, the lady with the twin dogs, and theo. Grandma (green coat, knits by the window, rides every Tuesday to visit her sister in the city) knows Theo because he gives her his seat every Tuesday. Note by his name: 'if it's theo, tell him she takes the 6:40 too.' Cliffhanger: one more line on the list, and it's about the granddaughter. Granddaughter's name not yet given. Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-27 via get_current_user). 2026-12-27: used the single upload on Lost and Found 4 (scheduled 9 AM, video 1U1mNOKWDUc, next 'Part 5 tomorrow at 9 AM'). Plot so far: June (21, named in part 4) lost her grandma-knitted red scarf on the 6:40 train; Theo (blue hat, always reading, went home for Christmas, 3 stops past hers) found it via the number stitched on the tag. Envelope 'to whoever finds this' in grandma's loopy cursive with her sheep drawing: 'if you found her scarf, you've found my granddaughter too.' List 'people i'd trust to find it': mr. okafor the conductor, the lady with the twin dogs, and theo. Grandma (green coat, knits by the window, rides every Tuesday to visit her sister in the city) knows Theo because he gives her his seat. Note: 'if it's theo, tell him she takes the 6:40 too.' Last line: 'her name is june. she'll say she's fine on her own. she isn't. sit with her on the 6:40 sometime.' Part 4: June saved him as 'theo (blue hat)'. Theo changed his ticket to come back to the city tonight (instead of after new year's); June will meet him at the station for the scarf. Cliffhanger: a lady in a green coat just sat down next to him on the train, knitting. Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
   "retired_series": [
     {
       "series": "Secret Santa",
