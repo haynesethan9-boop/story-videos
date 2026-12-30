@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-29",
+  "last_run_date": "2026-12-30",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -10,10 +10,10 @@
   },
   "lanes": {
     "A": {
-      "series": "Lost and Found",
-      "slug": "lost-and-found",
-      "last_episode": 6,
-      "planned_length": 7
+      "series": null,
+      "slug": null,
+      "last_episode": 0,
+      "planned_length": null
     },
     "B": {
       "series": null,
@@ -63,6 +63,13 @@
       "last_episode": 8,
       "planned_length": 8,
       "finished": "2026-12-23"
+    },
+    {
+      "series": "Lost and Found",
+      "slug": "lost-and-found",
+      "last_episode": 7,
+      "planned_length": 7,
+      "finished": "2026-12-30"
     }
   ],
   "posted": [
@@ -323,10 +330,16 @@
       "slot": "09:00",
       "file": "videos/lost-and-found-part-6.mp4",
       "video_id": "CVRXDm2WQbI"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "09:00",
+      "file": "videos/lost-and-found-part-7.mp4",
+      "video_id": "CYha6o80MPs"
     }
   ],
   "pending_uploads": [],
-  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-28 via get_current_user). 2026-12-29: still Trial, used the single upload on Lost and Found 6. 2026-12-28: used the single upload on Lost and Found 5 (scheduled 9 AM, video UP3itd9jzmE, next 'Part 6 tomorrow at 9 AM'). Plot so far: June (21, named in part 4) lost her grandma-knitted red scarf on the 6:40 train; Theo (blue hat, always reading, went home for Christmas, 3 stops past hers) found it via the number stitched on the tag. Envelope 'to whoever finds this' in grandma's loopy cursive with her sheep drawing: 'if you found her scarf, you've found my granddaughter too.' List 'people i'd trust to find it': mr. okafor the conductor, the lady with the twin dogs, and theo. Grandma (green coat, knits by the window, rides every Tuesday to visit her sister in the city) knows Theo because he gives her his seat. Note: 'if it's theo, tell him she takes the 6:40 too.' Last line: 'her name is june. she'll say she's fine on her own. she isn't. sit with her on the 6:40 sometime.' Part 4: June saved him as 'theo (blue hat)'. Theo changed his ticket to come back to the city tonight (instead of after new year's); June will meet him at the station for the scarf. Cliffhanger: a lady in a green coat just sat down next to him on the train, knitting. Part 5: grandma (sheep pin on collar) sat by Theo on Monday's train; admits she 'tucked the letter in, just in case'; ignores June's call; is knitting Theo a blue hat ('old one has had a long life'); invited him to Sunday dinner: 'june will say no. come anyway.' Part 6 (2026-12-29, 9 AM, video CVRXDm2WQbI, next 'Part 7 tomorrow at 9 AM'): June met Theo on platform 4; grandma got off too ('her stop is wherever june is'), finished the very blue hat on the train; Theo handed over the scarf ('it kept warm. like i promised'), said he came back 'not just for the scarf'; grandma hugged them both and walked off humming. Cliffhanger: she left another envelope in Theo's coat pocket. Part 7 (finale) should open that envelope and end the series (Sunday dinner / sitting together on the 6:40 are open threads). Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-30 via get_current_user). 2026-12-30: used the single upload on Lost and Found 7 (finale, scheduled 9 AM, video CYha6o80MPs, next 'New story tomorrow'). Finale: June and Theo opened grandma's envelope on platform 4: two 6:40 train tickets for every Tuesday in January ('my sister can visit me now. these seats are yours.'), Sunday dinner at six, 'june, wear the scarf.' Ended with Theo saving her as 'june (red scarf)'. Lost and Found moved to finished_series. Lane A is empty: start a brand-new original series in lane A on 2026-12-31 (new title, slug, planned_length 6-9). Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
   "retired_series": [
     {
       "series": "Secret Santa",
