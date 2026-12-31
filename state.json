@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2026-12-30",
+  "last_run_date": "2026-12-31",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -10,10 +10,10 @@
   },
   "lanes": {
     "A": {
-      "series": null,
-      "slug": null,
-      "last_episode": 0,
-      "planned_length": null
+      "series": "The Sticky Note",
+      "slug": "the-sticky-note",
+      "last_episode": 1,
+      "planned_length": 7
     },
     "B": {
       "series": null,
@@ -336,10 +336,16 @@
       "slot": "09:00",
       "file": "videos/lost-and-found-part-7.mp4",
       "video_id": "CYha6o80MPs"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "09:00",
+      "file": "videos/the-sticky-note-part-1.mp4",
+      "video_id": "NZKlvlLqxo8"
     }
   ],
   "pending_uploads": [],
-  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-30 via get_current_user). 2026-12-30: used the single upload on Lost and Found 7 (finale, scheduled 9 AM, video CYha6o80MPs, next 'New story tomorrow'). Finale: June and Theo opened grandma's envelope on platform 4: two 6:40 train tickets for every Tuesday in January ('my sister can visit me now. these seats are yours.'), Sunday dinner at six, 'june, wear the scarf.' Ended with Theo saving her as 'june (red scarf)'. Lost and Found moved to finished_series. Lane A is empty: start a brand-new original series in lane A on 2026-12-31 (new title, slug, planned_length 6-9). Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2026-12-31 via get_current_user). 2026-12-31: started new lane-A series The Sticky Note (slug the-sticky-note, story files stories/the_sticky_note_epN.json, planned_length 7). Part 1 scheduled 9 AM, video NZKlvlLqxo8, next 'Part 2 tomorrow at 9 AM'. Premise: Maya-style narrator (unnamed 'me', college student) leaves self-encouragement sticky notes at library desk 12; a stranger who sits there after her texts the number on her 'if found, return highlighter' note. He's been using her yellow highlighter, her notes helped him pass organic chem, he's been leaving notes back under the lamp (tape side up). Cliffhanger: she finds a folded note; 'don't open it yet. i'm two tables behind you.' Neither character named yet. Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts.",
   "retired_series": [
     {
       "series": "Secret Santa",
