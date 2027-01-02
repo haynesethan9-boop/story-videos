@@ -1,6 +1,6 @@
 {
   "youtube_account": "149565",
-  "last_run_date": "2027-01-01",
+  "last_run_date": "2027-01-02",
   "slots": {
     "09:00": "A",
     "12:00": "A",
@@ -12,7 +12,7 @@
     "A": {
       "series": "The Sticky Note",
       "slug": "the-sticky-note",
-      "last_episode": 2,
+      "last_episode": 3,
       "planned_length": 7
     },
     "B": {
@@ -348,10 +348,16 @@
       "slot": "09:00",
       "file": "videos/the-sticky-note-part-2.mp4",
       "video_id": "AJE8OHJBufU"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "09:00",
+      "file": "videos/the-sticky-note-part-3.mp4",
+      "video_id": "vOXxUV8D1XE"
     }
   ],
   "pending_uploads": [],
-  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2027-01-01 via get_current_user). 2026-12-31: started new lane-A series The Sticky Note (slug the-sticky-note, story files stories/the_sticky_note_epN.json, planned_length 7). Part 1 scheduled 9 AM, video NZKlvlLqxo8, next 'Part 2 tomorrow at 9 AM'. Premise: narrator (unnamed 'me', college student) leaves self-encouragement sticky notes at library desk 12; a stranger who sits there after her texts the number on her 'if found, return highlighter' note. He's been using her yellow highlighter, her notes helped him pass organic chem, he's been leaving notes back under the lamp (tape side up). Cliffhanger: she finds a folded note; 'don't open it yet. i'm two tables behind you.' Neither character named yet. Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts. 2027-01-01: Part 2 scheduled 9 AM, video AJE8OHJBufU, next 'Part 3 tomorrow at 9 AM'. Part 2: guy in 'ugly green hoodie', kept all 23 of her notes in order in his chem binder; she tells him to keep the highlighter; note says 'look up'. Cliffhanger: 'i'm standing at your desk'. Still unnamed.",
+  "pending_note": "Windsor.ai team still on Trial plan, 1 YouTube upload/day (confirmed 2027-01-01 via get_current_user). 2026-12-31: started new lane-A series The Sticky Note (slug the-sticky-note, story files stories/the_sticky_note_epN.json, planned_length 7). Part 1 scheduled 9 AM, video NZKlvlLqxo8, next 'Part 2 tomorrow at 9 AM'. Premise: narrator (unnamed 'me', college student) leaves self-encouragement sticky notes at library desk 12; a stranger who sits there after her texts the number on her 'if found, return highlighter' note. He's been using her yellow highlighter, her notes helped him pass organic chem, he's been leaving notes back under the lamp (tape side up). Cliffhanger: she finds a folded note; 'don't open it yet. i'm two tables behind you.' Neither character named yet. Lanes B and C still empty. Do not render more episodes than can be uploaded while the 1/day limit holds. last_episode only counts posted parts. 2027-01-01: Part 2 scheduled 9 AM, video AJE8OHJBufU, next 'Part 3 tomorrow at 9 AM'. Part 2: guy in 'ugly green hoodie', kept all 23 of her notes in order in his chem binder; she tells him to keep the highlighter; note says 'look up'. Cliffhanger: 'i'm standing at your desk'. Still unnamed. 2027-01-02: still Trial (get_current_user). Part 3 scheduled 9 AM, video vOXxUV8D1XE, next 'Part 4 tomorrow at 9 AM'. Part 3: names revealed - he is Theo, she is June. His hoodie is nicknamed 'the pickle' by his roommate. She writes 'drink water' on her notes. He borrowed a chair from desk 13 and asks her to study together tomorrow at desk 12; he planned it for three weeks. Cliffhanger: 'i'm not actually a student here anymore'.",
   "retired_series": [
     {
       "series": "Secret Santa",
